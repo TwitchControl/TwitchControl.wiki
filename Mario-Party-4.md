@@ -1,5 +1,3 @@
-# Mario Party 4
-
 1. **+1 Star P1**
    - Adds 1 star to Player 1 (Top Left).
 
